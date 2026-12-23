@@ -26,6 +26,13 @@ Draft pool shrinking as a series goes on.
 - Champion names are used as factual identifiers only, the same as the main project. No Riot artwork,
   logos or other assets are included.
 
+## The sample, in numbers
+
+10 invented teams, 3 invented patches, 270 series, 962 games, 9,620 player rows, seed 20261224.
+Every series is played to its full length, so a Bo3 is always three games and a Bo5 always five, and
+the last game of every series has a non-empty Fearless Draft pool. Real data has sweeps as well; this
+sample does not, which is one more way it is not a real dataset.
+
 ## Rebuild it
 
 Python 3 standard library only, no install step.
